@@ -8,14 +8,14 @@ package Paquete;
  *
  * @author danielmogollon
  */
-public class ElegirDificultad extends javax.swing.JFrame {
+public class PantallaPausa extends javax.swing.JFrame {
     
-    private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(ElegirDificultad.class.getName());
+    private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(PantallaPausa.class.getName());
 
     /**
      * Creates new form PantallaInicio
      */
-    public ElegirDificultad() {
+    public PantallaPausa() {
         initComponents();
     }
 
@@ -108,7 +108,7 @@ public class ElegirDificultad extends javax.swing.JFrame {
         //</editor-fold>
 
         /* Create and display the form */
-        java.awt.EventQueue.invokeLater(() -> new ElegirDificultad().setVisible(true));
+        java.awt.EventQueue.invokeLater(() -> new PantallaPausa().setVisible(true));
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
