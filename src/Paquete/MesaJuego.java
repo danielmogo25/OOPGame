@@ -38,7 +38,7 @@ public class MesaJuego extends javax.swing.JFrame {
         jPanel1.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
         Fondo.setBackground(new java.awt.Color(153, 255, 153));
-        Fondo.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/Mesa de madera cálida e ilustrada.png"))); // NOI18N
+        Fondo.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/MesaMadera.png"))); // NOI18N
         Fondo.setOpaque(true);
         Fondo.setPreferredSize(new java.awt.Dimension(1280, 720));
         jPanel1.add(Fondo, new org.netbeans.lib.awtextra.AbsoluteConstraints(2, 0, 1630, 907));
@@ -55,7 +55,7 @@ public class MesaJuego extends javax.swing.JFrame {
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(layout.createSequentialGroup()
                 .addComponent(jPanel1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addGap(0, 0, Short.MAX_VALUE))
+                .addGap(0, 6, Short.MAX_VALUE))
         );
 
         pack();
