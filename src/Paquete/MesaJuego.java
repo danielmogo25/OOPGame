@@ -29,6 +29,16 @@ public class MesaJuego extends javax.swing.JFrame {
     private void initComponents() {
 
         jPanel1 = new javax.swing.JPanel();
+        botonCondensada = new javax.swing.JButton();
+        botonBocadillo = new javax.swing.JButton();
+        botonPanela = new javax.swing.JButton();
+        botonArequipe = new javax.swing.JButton();
+        botonLimpiar = new javax.swing.JButton();
+        botonQueso = new javax.swing.JButton();
+        botonServir = new javax.swing.JButton();
+        jButton1 = new javax.swing.JButton();
+        jLabel2 = new javax.swing.JLabel();
+        OllaVacia = new javax.swing.JLabel();
         Fondo = new javax.swing.JLabel();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
@@ -37,11 +47,57 @@ public class MesaJuego extends javax.swing.JFrame {
         jPanel1.setSize(new java.awt.Dimension(1280, 720));
         jPanel1.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
+        botonCondensada.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/BotellaCondensada.png"))); // NOI18N
+        botonCondensada.setContentAreaFilled(false);
+        botonCondensada.addActionListener(this::botonCondensadaActionPerformed);
+        jPanel1.add(botonCondensada, new org.netbeans.lib.awtextra.AbsoluteConstraints(960, 0, 220, 270));
+
+        botonBocadillo.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/TazonBocadillos.png"))); // NOI18N
+        botonBocadillo.setContentAreaFilled(false);
+        botonBocadillo.addActionListener(this::botonBocadilloActionPerformed);
+        jPanel1.add(botonBocadillo, new org.netbeans.lib.awtextra.AbsoluteConstraints(1230, 10, -1, -1));
+
+        botonPanela.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/TazonPanela.png"))); // NOI18N
+        botonPanela.setContentAreaFilled(false);
+        botonPanela.addActionListener(this::botonPanelaActionPerformed);
+        jPanel1.add(botonPanela, new org.netbeans.lib.awtextra.AbsoluteConstraints(1230, 270, -1, -1));
+
+        botonArequipe.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/BotellaArequipe.png"))); // NOI18N
+        botonArequipe.setContentAreaFilled(false);
+        botonArequipe.addActionListener(this::botonArequipeActionPerformed);
+        jPanel1.add(botonArequipe, new org.netbeans.lib.awtextra.AbsoluteConstraints(510, 10, 200, 260));
+
+        botonLimpiar.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/BotonLimpiar.png"))); // NOI18N
+        botonLimpiar.setContentAreaFilled(false);
+        botonLimpiar.addActionListener(this::botonLimpiarActionPerformed);
+        jPanel1.add(botonLimpiar, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 610, -1, -1));
+
+        botonQueso.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/TazonQueso.png"))); // NOI18N
+        botonQueso.setContentAreaFilled(false);
+        botonQueso.addActionListener(this::botonQuesoActionPerformed);
+        jPanel1.add(botonQueso, new org.netbeans.lib.awtextra.AbsoluteConstraints(1240, 510, -1, -1));
+
+        botonServir.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/BotonServir.png"))); // NOI18N
+        botonServir.setContentAreaFilled(false);
+        botonServir.addActionListener(this::botonServirActionPerformed);
+        jPanel1.add(botonServir, new org.netbeans.lib.awtextra.AbsoluteConstraints(30, 460, -1, -1));
+        jPanel1.add(jButton1, new org.netbeans.lib.awtextra.AbsoluteConstraints(790, 110, -1, 50));
+
+        jLabel2.setBackground(new java.awt.Color(255, 255, 255));
+        jLabel2.setFont(new java.awt.Font("Khmer MN", 1, 36)); // NOI18N
+        jLabel2.setText("Pedido:");
+        jLabel2.setVerticalAlignment(javax.swing.SwingConstants.TOP);
+        jLabel2.setOpaque(true);
+        jPanel1.add(jLabel2, new org.netbeans.lib.awtextra.AbsoluteConstraints(60, 40, 430, 400));
+
+        OllaVacia.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/OllaVacia.png"))); // NOI18N
+        jPanel1.add(OllaVacia, new org.netbeans.lib.awtextra.AbsoluteConstraints(510, 210, -1, 580));
+
         Fondo.setBackground(new java.awt.Color(153, 255, 153));
         Fondo.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/MesaMadera.png"))); // NOI18N
         Fondo.setOpaque(true);
         Fondo.setPreferredSize(new java.awt.Dimension(1280, 720));
-        jPanel1.add(Fondo, new org.netbeans.lib.awtextra.AbsoluteConstraints(2, 0, 1630, 907));
+        jPanel1.add(Fondo, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, 1630, 930));
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
         getContentPane().setLayout(layout);
@@ -55,11 +111,39 @@ public class MesaJuego extends javax.swing.JFrame {
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(layout.createSequentialGroup()
                 .addComponent(jPanel1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addGap(0, 6, Short.MAX_VALUE))
+                .addGap(0, 0, Short.MAX_VALUE))
         );
 
         pack();
     }// </editor-fold>//GEN-END:initComponents
+
+    private void botonCondensadaActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_botonCondensadaActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_botonCondensadaActionPerformed
+
+    private void botonBocadilloActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_botonBocadilloActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_botonBocadilloActionPerformed
+
+    private void botonPanelaActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_botonPanelaActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_botonPanelaActionPerformed
+
+    private void botonArequipeActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_botonArequipeActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_botonArequipeActionPerformed
+
+    private void botonLimpiarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_botonLimpiarActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_botonLimpiarActionPerformed
+
+    private void botonQuesoActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_botonQuesoActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_botonQuesoActionPerformed
+
+    private void botonServirActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_botonServirActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_botonServirActionPerformed
 
     /**
      * @param args the command line arguments
@@ -88,6 +172,16 @@ public class MesaJuego extends javax.swing.JFrame {
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
     private javax.swing.JLabel Fondo;
+    private javax.swing.JLabel OllaVacia;
+    private javax.swing.JButton botonArequipe;
+    private javax.swing.JButton botonBocadillo;
+    private javax.swing.JButton botonCondensada;
+    private javax.swing.JButton botonLimpiar;
+    private javax.swing.JButton botonPanela;
+    private javax.swing.JButton botonQueso;
+    private javax.swing.JButton botonServir;
+    private javax.swing.JButton jButton1;
+    private javax.swing.JLabel jLabel2;
     private javax.swing.JPanel jPanel1;
     // End of variables declaration//GEN-END:variables
 }

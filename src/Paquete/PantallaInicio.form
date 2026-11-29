@@ -59,7 +59,7 @@
               <Font name="Khmer MN" size="48" style="1"/>
             </Property>
             <Property name="icon" type="javax.swing.Icon" editor="org.netbeans.modules.form.editors2.IconEditor">
-              <Image iconType="3" name="/Imagenes/jugar.png"/>
+              <Image iconType="3" name="/Imagenes/BotonJugar.png"/>
             </Property>
             <Property name="contentAreaFilled" type="boolean" value="false"/>
           </Properties>
@@ -75,7 +75,7 @@
               <Font name="Khmer MN" size="48" style="1"/>
             </Property>
             <Property name="icon" type="javax.swing.Icon" editor="org.netbeans.modules.form.editors2.IconEditor">
-              <Image iconType="3" name="/Imagenes/salir.png"/>
+              <Image iconType="3" name="/Imagenes/BotonSalir.png"/>
             </Property>
             <Property name="contentAreaFilled" type="boolean" value="false"/>
           </Properties>

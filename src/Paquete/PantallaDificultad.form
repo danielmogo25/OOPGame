@@ -56,7 +56,7 @@
         <Component class="javax.swing.JLabel" name="jLabel1">
           <Properties>
             <Property name="icon" type="javax.swing.Icon" editor="org.netbeans.modules.form.editors2.IconEditor">
-              <Image iconType="3" name="/Imagenes/Banner de Selecci&#xf3;n de Dificultad.png"/>
+              <Image iconType="3" name="/Imagenes/BotonSeleccion.png"/>
             </Property>
           </Properties>
           <Constraints>
@@ -71,7 +71,7 @@
               <Font name="Khmer MN" size="48" style="1"/>
             </Property>
             <Property name="icon" type="javax.swing.Icon" editor="org.netbeans.modules.form.editors2.IconEditor">
-              <Image iconType="3" name="/Imagenes/Bot&#xf3;n de dificultad Dif&#xed;cil.png"/>
+              <Image iconType="3" name="/Imagenes/BotonDificultad.png"/>
             </Property>
             <Property name="contentAreaFilled" type="boolean" value="false"/>
           </Properties>
@@ -87,7 +87,7 @@
               <Font name="Khmer MN" size="48" style="1"/>
             </Property>
             <Property name="icon" type="javax.swing.Icon" editor="org.netbeans.modules.form.editors2.IconEditor">
-              <Image iconType="3" name="/Imagenes/Bot&#xf3;n de juego &#x201c;F&#xe1;cil&#x201d; con estrella.png"/>
+              <Image iconType="3" name="/Imagenes/BotonFacil.png"/>
             </Property>
             <Property name="contentAreaFilled" type="boolean" value="false"/>
           </Properties>
@@ -103,7 +103,7 @@
               <Font name="Khmer MN" size="48" style="1"/>
             </Property>
             <Property name="icon" type="javax.swing.Icon" editor="org.netbeans.modules.form.editors2.IconEditor">
-              <Image iconType="3" name="/Imagenes/Bot&#xf3;n de juego &#x201c;Medio&#x201d; con estrella.png"/>
+              <Image iconType="3" name="/Imagenes/BotonMedio.png"/>
             </Property>
             <Property name="contentAreaFilled" type="boolean" value="false"/>
           </Properties>

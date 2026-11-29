@@ -56,13 +56,12 @@
         <Component class="javax.swing.JLabel" name="jLabel1">
           <Properties>
             <Property name="icon" type="javax.swing.Icon" editor="org.netbeans.modules.form.editors2.IconEditor">
-              <Image iconType="3" name="/Imagenes/pausado.png"/>
+              <Image iconType="3" name="/Imagenes/BotonPausado.png"/>
             </Property>
-            <Property name="text" type="java.lang.String" value="jLabel1"/>
           </Properties>
           <Constraints>
             <Constraint layoutClass="org.netbeans.modules.form.compat2.layouts.DesignAbsoluteLayout" value="org.netbeans.modules.form.compat2.layouts.DesignAbsoluteLayout$AbsoluteConstraintsDescription">
-              <AbsoluteConstraints x="350" y="250" width="-1" height="-1"/>
+              <AbsoluteConstraints x="310" y="230" width="-1" height="-1"/>
             </Constraint>
           </Constraints>
         </Component>
@@ -72,13 +71,14 @@
               <Font name="Khmer MN" size="48" style="1"/>
             </Property>
             <Property name="icon" type="javax.swing.Icon" editor="org.netbeans.modules.form.editors2.IconEditor">
-              <Image iconType="3" name="/Imagenes/salir.png"/>
+              <Image iconType="3" name="/Imagenes/BotonSalir.png"/>
             </Property>
+            <Property name="borderPainted" type="boolean" value="false"/>
             <Property name="contentAreaFilled" type="boolean" value="false"/>
           </Properties>
           <Constraints>
             <Constraint layoutClass="org.netbeans.modules.form.compat2.layouts.DesignAbsoluteLayout" value="org.netbeans.modules.form.compat2.layouts.DesignAbsoluteLayout$AbsoluteConstraintsDescription">
-              <AbsoluteConstraints x="610" y="580" width="460" height="110"/>
+              <AbsoluteConstraints x="580" y="560" width="460" height="110"/>
             </Constraint>
           </Constraints>
         </Component>
@@ -88,13 +88,13 @@
               <Font name="Khmer MN" size="48" style="1"/>
             </Property>
             <Property name="icon" type="javax.swing.Icon" editor="org.netbeans.modules.form.editors2.IconEditor">
-              <Image iconType="3" name="/Imagenes/continuar.png"/>
+              <Image iconType="3" name="/Imagenes/BotonContinuar.png"/>
             </Property>
             <Property name="contentAreaFilled" type="boolean" value="false"/>
           </Properties>
           <Constraints>
             <Constraint layoutClass="org.netbeans.modules.form.compat2.layouts.DesignAbsoluteLayout" value="org.netbeans.modules.form.compat2.layouts.DesignAbsoluteLayout$AbsoluteConstraintsDescription">
-              <AbsoluteConstraints x="540" y="440" width="460" height="110"/>
+              <AbsoluteConstraints x="500" y="430" width="460" height="110"/>
             </Constraint>
           </Constraints>
         </Component>
