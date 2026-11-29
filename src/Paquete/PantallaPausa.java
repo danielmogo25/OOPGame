@@ -30,8 +30,8 @@ public class PantallaPausa extends javax.swing.JFrame {
 
         jPanel1 = new javax.swing.JPanel();
         jLabel1 = new javax.swing.JLabel();
-        jButton2 = new javax.swing.JButton();
-        jButton3 = new javax.swing.JButton();
+        botonSalir = new javax.swing.JButton();
+        botonContinuar = new javax.swing.JButton();
         Fondo = new javax.swing.JLabel();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
@@ -43,16 +43,16 @@ public class PantallaPausa extends javax.swing.JFrame {
         jLabel1.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/BotonPausado.png"))); // NOI18N
         jPanel1.add(jLabel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(310, 230, -1, -1));
 
-        jButton2.setFont(new java.awt.Font("Khmer MN", 1, 48)); // NOI18N
-        jButton2.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/BotonSalir.png"))); // NOI18N
-        jButton2.setBorderPainted(false);
-        jButton2.setContentAreaFilled(false);
-        jPanel1.add(jButton2, new org.netbeans.lib.awtextra.AbsoluteConstraints(580, 560, 460, 110));
+        botonSalir.setFont(new java.awt.Font("Khmer MN", 1, 48)); // NOI18N
+        botonSalir.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/BotonSalir.png"))); // NOI18N
+        botonSalir.setBorderPainted(false);
+        botonSalir.setContentAreaFilled(false);
+        jPanel1.add(botonSalir, new org.netbeans.lib.awtextra.AbsoluteConstraints(580, 560, 460, 110));
 
-        jButton3.setFont(new java.awt.Font("Khmer MN", 1, 48)); // NOI18N
-        jButton3.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/BotonContinuar.png"))); // NOI18N
-        jButton3.setContentAreaFilled(false);
-        jPanel1.add(jButton3, new org.netbeans.lib.awtextra.AbsoluteConstraints(500, 430, 460, 110));
+        botonContinuar.setFont(new java.awt.Font("Khmer MN", 1, 48)); // NOI18N
+        botonContinuar.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/BotonContinuar.png"))); // NOI18N
+        botonContinuar.setContentAreaFilled(false);
+        jPanel1.add(botonContinuar, new org.netbeans.lib.awtextra.AbsoluteConstraints(500, 430, 460, 110));
 
         Fondo.setBackground(new java.awt.Color(153, 255, 153));
         Fondo.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/PuestoInicio.png"))); // NOI18N
@@ -105,8 +105,8 @@ public class PantallaPausa extends javax.swing.JFrame {
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
     private javax.swing.JLabel Fondo;
-    private javax.swing.JButton jButton2;
-    private javax.swing.JButton jButton3;
+    private javax.swing.JButton botonContinuar;
+    private javax.swing.JButton botonSalir;
     private javax.swing.JLabel jLabel1;
     private javax.swing.JPanel jPanel1;
     // End of variables declaration//GEN-END:variables

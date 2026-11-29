@@ -36,8 +36,8 @@ public class MesaJuego extends javax.swing.JFrame {
         botonLimpiar = new javax.swing.JButton();
         botonQueso = new javax.swing.JButton();
         botonServir = new javax.swing.JButton();
-        jButton1 = new javax.swing.JButton();
-        jLabel2 = new javax.swing.JLabel();
+        botoPausa = new javax.swing.JButton();
+        labelPedido = new javax.swing.JLabel();
         OllaVacia = new javax.swing.JLabel();
         Fondo = new javax.swing.JLabel();
 
@@ -81,14 +81,17 @@ public class MesaJuego extends javax.swing.JFrame {
         botonServir.setContentAreaFilled(false);
         botonServir.addActionListener(this::botonServirActionPerformed);
         jPanel1.add(botonServir, new org.netbeans.lib.awtextra.AbsoluteConstraints(30, 460, -1, -1));
-        jPanel1.add(jButton1, new org.netbeans.lib.awtextra.AbsoluteConstraints(790, 110, -1, 50));
 
-        jLabel2.setBackground(new java.awt.Color(255, 255, 255));
-        jLabel2.setFont(new java.awt.Font("Khmer MN", 1, 36)); // NOI18N
-        jLabel2.setText("Pedido:");
-        jLabel2.setVerticalAlignment(javax.swing.SwingConstants.TOP);
-        jLabel2.setOpaque(true);
-        jPanel1.add(jLabel2, new org.netbeans.lib.awtextra.AbsoluteConstraints(60, 40, 430, 400));
+        botoPausa.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/BotonPausa.png"))); // NOI18N
+        botoPausa.setContentAreaFilled(false);
+        jPanel1.add(botoPausa, new org.netbeans.lib.awtextra.AbsoluteConstraints(790, 50, 130, 110));
+
+        labelPedido.setBackground(new java.awt.Color(255, 255, 255));
+        labelPedido.setFont(new java.awt.Font("Khmer MN", 1, 36)); // NOI18N
+        labelPedido.setText("Pedido:");
+        labelPedido.setVerticalAlignment(javax.swing.SwingConstants.TOP);
+        labelPedido.setOpaque(true);
+        jPanel1.add(labelPedido, new org.netbeans.lib.awtextra.AbsoluteConstraints(60, 40, 430, 400));
 
         OllaVacia.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/OllaVacia.png"))); // NOI18N
         jPanel1.add(OllaVacia, new org.netbeans.lib.awtextra.AbsoluteConstraints(510, 210, -1, 580));
@@ -173,6 +176,7 @@ public class MesaJuego extends javax.swing.JFrame {
     // Variables declaration - do not modify//GEN-BEGIN:variables
     private javax.swing.JLabel Fondo;
     private javax.swing.JLabel OllaVacia;
+    private javax.swing.JButton botoPausa;
     private javax.swing.JButton botonArequipe;
     private javax.swing.JButton botonBocadillo;
     private javax.swing.JButton botonCondensada;
@@ -180,8 +184,7 @@ public class MesaJuego extends javax.swing.JFrame {
     private javax.swing.JButton botonPanela;
     private javax.swing.JButton botonQueso;
     private javax.swing.JButton botonServir;
-    private javax.swing.JButton jButton1;
-    private javax.swing.JLabel jLabel2;
     private javax.swing.JPanel jPanel1;
+    private javax.swing.JLabel labelPedido;
     // End of variables declaration//GEN-END:variables
 }

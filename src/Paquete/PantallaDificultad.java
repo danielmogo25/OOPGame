@@ -30,9 +30,9 @@ public class PantallaDificultad extends javax.swing.JFrame {
 
         jPanel1 = new javax.swing.JPanel();
         jLabel1 = new javax.swing.JLabel();
-        jButton2 = new javax.swing.JButton();
-        jButton3 = new javax.swing.JButton();
-        jButton4 = new javax.swing.JButton();
+        botonDificil = new javax.swing.JButton();
+        botonFacil = new javax.swing.JButton();
+        botonMedio = new javax.swing.JButton();
         Fondo = new javax.swing.JLabel();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
@@ -44,20 +44,20 @@ public class PantallaDificultad extends javax.swing.JFrame {
         jLabel1.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/BotonSeleccion.png"))); // NOI18N
         jPanel1.add(jLabel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(380, 120, -1, -1));
 
-        jButton2.setFont(new java.awt.Font("Khmer MN", 1, 48)); // NOI18N
-        jButton2.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/BotonDificultad.png"))); // NOI18N
-        jButton2.setContentAreaFilled(false);
-        jPanel1.add(jButton2, new org.netbeans.lib.awtextra.AbsoluteConstraints(950, 470, 490, 150));
+        botonDificil.setFont(new java.awt.Font("Khmer MN", 1, 48)); // NOI18N
+        botonDificil.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/BotonDificultad.png"))); // NOI18N
+        botonDificil.setContentAreaFilled(false);
+        jPanel1.add(botonDificil, new org.netbeans.lib.awtextra.AbsoluteConstraints(950, 470, 490, 150));
 
-        jButton3.setFont(new java.awt.Font("Khmer MN", 1, 48)); // NOI18N
-        jButton3.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/BotonFacil.png"))); // NOI18N
-        jButton3.setContentAreaFilled(false);
-        jPanel1.add(jButton3, new org.netbeans.lib.awtextra.AbsoluteConstraints(10, 470, 480, 140));
+        botonFacil.setFont(new java.awt.Font("Khmer MN", 1, 48)); // NOI18N
+        botonFacil.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/BotonFacil.png"))); // NOI18N
+        botonFacil.setContentAreaFilled(false);
+        jPanel1.add(botonFacil, new org.netbeans.lib.awtextra.AbsoluteConstraints(10, 470, 480, 140));
 
-        jButton4.setFont(new java.awt.Font("Khmer MN", 1, 48)); // NOI18N
-        jButton4.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/BotonMedio.png"))); // NOI18N
-        jButton4.setContentAreaFilled(false);
-        jPanel1.add(jButton4, new org.netbeans.lib.awtextra.AbsoluteConstraints(470, 370, 490, 150));
+        botonMedio.setFont(new java.awt.Font("Khmer MN", 1, 48)); // NOI18N
+        botonMedio.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/BotonMedio.png"))); // NOI18N
+        botonMedio.setContentAreaFilled(false);
+        jPanel1.add(botonMedio, new org.netbeans.lib.awtextra.AbsoluteConstraints(470, 370, 490, 150));
 
         Fondo.setBackground(new java.awt.Color(153, 255, 153));
         Fondo.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/PuestoInicio.png"))); // NOI18N
@@ -110,9 +110,9 @@ public class PantallaDificultad extends javax.swing.JFrame {
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
     private javax.swing.JLabel Fondo;
-    private javax.swing.JButton jButton2;
-    private javax.swing.JButton jButton3;
-    private javax.swing.JButton jButton4;
+    private javax.swing.JButton botonDificil;
+    private javax.swing.JButton botonFacil;
+    private javax.swing.JButton botonMedio;
     private javax.swing.JLabel jLabel1;
     private javax.swing.JPanel jPanel1;
     // End of variables declaration//GEN-END:variables

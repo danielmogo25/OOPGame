@@ -29,8 +29,8 @@ public class PantallaInicio extends javax.swing.JFrame {
     private void initComponents() {
 
         jPanel1 = new javax.swing.JPanel();
-        jButton2 = new javax.swing.JButton();
-        jButton3 = new javax.swing.JButton();
+        botonJugar = new javax.swing.JButton();
+        botonSalir = new javax.swing.JButton();
         jLabel2 = new javax.swing.JLabel();
         Fondo = new javax.swing.JLabel();
 
@@ -40,15 +40,15 @@ public class PantallaInicio extends javax.swing.JFrame {
         jPanel1.setSize(new java.awt.Dimension(1280, 720));
         jPanel1.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
-        jButton2.setFont(new java.awt.Font("Khmer MN", 1, 48)); // NOI18N
-        jButton2.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/BotonJugar.png"))); // NOI18N
-        jButton2.setContentAreaFilled(false);
-        jPanel1.add(jButton2, new org.netbeans.lib.awtextra.AbsoluteConstraints(720, 380, 490, 120));
+        botonJugar.setFont(new java.awt.Font("Khmer MN", 1, 48)); // NOI18N
+        botonJugar.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/BotonJugar.png"))); // NOI18N
+        botonJugar.setContentAreaFilled(false);
+        jPanel1.add(botonJugar, new org.netbeans.lib.awtextra.AbsoluteConstraints(720, 380, 490, 120));
 
-        jButton3.setFont(new java.awt.Font("Khmer MN", 1, 48)); // NOI18N
-        jButton3.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/BotonSalir.png"))); // NOI18N
-        jButton3.setContentAreaFilled(false);
-        jPanel1.add(jButton3, new org.netbeans.lib.awtextra.AbsoluteConstraints(790, 520, 480, 80));
+        botonSalir.setFont(new java.awt.Font("Khmer MN", 1, 48)); // NOI18N
+        botonSalir.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/BotonSalir.png"))); // NOI18N
+        botonSalir.setContentAreaFilled(false);
+        jPanel1.add(botonSalir, new org.netbeans.lib.awtextra.AbsoluteConstraints(790, 520, 480, 80));
 
         jLabel2.setFont(new java.awt.Font("Khmer MN", 3, 100)); // NOI18N
         jLabel2.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
@@ -106,8 +106,8 @@ public class PantallaInicio extends javax.swing.JFrame {
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
     private javax.swing.JLabel Fondo;
-    private javax.swing.JButton jButton2;
-    private javax.swing.JButton jButton3;
+    private javax.swing.JButton botonJugar;
+    private javax.swing.JButton botonSalir;
     private javax.swing.JLabel jLabel2;
     private javax.swing.JPanel jPanel1;
     // End of variables declaration//GEN-END:variables

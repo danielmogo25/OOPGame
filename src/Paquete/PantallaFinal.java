@@ -42,7 +42,7 @@ public class PantallaFinal extends javax.swing.JFrame {
         jPanel1.add(jLabel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(430, 90, -1, -1));
 
         Fondo.setBackground(new java.awt.Color(153, 255, 153));
-        Fondo.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/PuestoInicio.png"))); // NOI18N
+        Fondo.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/Noche.png"))); // NOI18N
         Fondo.setOpaque(true);
         Fondo.setPreferredSize(new java.awt.Dimension(1280, 720));
         jPanel1.add(Fondo, new org.netbeans.lib.awtextra.AbsoluteConstraints(2, 0, 1630, 907));
