@@ -148,4 +148,14 @@ public class Postre {
     public List<Topping> getToppings() {
         return toppings;
     }
+
+    public int cantidadTopping(String nombre) {
+       Topping t = buscar(nombre);
+
+    if (t == null) {
+        return 0;
+    }
+
+    return t.getPorcionesServidas();
+    }
 }

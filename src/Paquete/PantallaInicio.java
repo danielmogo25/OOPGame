@@ -43,11 +43,13 @@ public class PantallaInicio extends javax.swing.JFrame {
         botonJugar.setFont(new java.awt.Font("Khmer MN", 1, 48)); // NOI18N
         botonJugar.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/BotonJugar.png"))); // NOI18N
         botonJugar.setContentAreaFilled(false);
+        botonJugar.addActionListener(this::botonJugarActionPerformed);
         jPanel1.add(botonJugar, new org.netbeans.lib.awtextra.AbsoluteConstraints(720, 380, 490, 120));
 
         botonSalir.setFont(new java.awt.Font("Khmer MN", 1, 48)); // NOI18N
         botonSalir.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/BotonSalir.png"))); // NOI18N
         botonSalir.setContentAreaFilled(false);
+        botonSalir.addActionListener(this::botonSalirActionPerformed);
         jPanel1.add(botonSalir, new org.netbeans.lib.awtextra.AbsoluteConstraints(790, 520, 480, 80));
 
         jLabel2.setFont(new java.awt.Font("Khmer MN", 3, 100)); // NOI18N
@@ -79,15 +81,18 @@ public class PantallaInicio extends javax.swing.JFrame {
         pack();
     }// </editor-fold>//GEN-END:initComponents
 
-    private void botonJugar(java.awt.event.ActionEvent evt){
-        PantallaDificultad ventana2 = new PantallaDificultad();
+    private void botonJugarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_botonJugarActionPerformed
+        // TODO add your handling code here:
+            PantallaDificultad ventana2 = new PantallaDificultad();
         ventana2.setVisible(true);
         this.dispose();
-    }
-    private void botonSalir(java.awt.event.ActionEvent evt){
-        this.dispose();
-    }
-    
+    }//GEN-LAST:event_botonJugarActionPerformed
+
+    private void botonSalirActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_botonSalirActionPerformed
+        // TODO add your handling code here:
+        System.exit(0);
+    }//GEN-LAST:event_botonSalirActionPerformed
+
     /**
      * @param args the command line arguments
      */

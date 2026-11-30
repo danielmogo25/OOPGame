@@ -10,6 +10,7 @@ import Modelo.Topping;
 import Modelo.ToppingSolido;
 import Modelo.ToppingLiquido;
 import javax.swing.ImageIcon;
+import javax.swing.JOptionPane;
 /**
  *
  * @author danielmogollon
@@ -27,6 +28,17 @@ public class MesaJuego extends javax.swing.JFrame {
     
     public MesaJuego(int dificultad) {
     initComponents();
+    bocadillo1.setVisible(false);
+    bocadillo2.setVisible(false);
+    bocadillo3.setVisible(false);    
+    panela1.setVisible(false);
+    panela2.setVisible(false);
+    panela3.setVisible(false);
+    queso1.setVisible(false);
+    queso2.setVisible(false);
+    queso3.setVisible(false);
+    condensada.setVisible(false);
+    arequipe.setVisible(false);
     juego = new Juego(dificultad);
     actualizarPedido();
     }   
@@ -56,6 +68,17 @@ public class MesaJuego extends javax.swing.JFrame {
     private void initComponents() {
 
         jPanel1 = new javax.swing.JPanel();
+        bocadillo1 = new javax.swing.JLabel();
+        bocadillo2 = new javax.swing.JLabel();
+        bocadillo3 = new javax.swing.JLabel();
+        panela1 = new javax.swing.JLabel();
+        panela2 = new javax.swing.JLabel();
+        panela3 = new javax.swing.JLabel();
+        queso1 = new javax.swing.JLabel();
+        queso2 = new javax.swing.JLabel();
+        queso3 = new javax.swing.JLabel();
+        condensada = new javax.swing.JLabel();
+        arequipe = new javax.swing.JLabel();
         botonCondensada = new javax.swing.JButton();
         botonBocadillo = new javax.swing.JButton();
         botonPanela = new javax.swing.JButton();
@@ -65,8 +88,8 @@ public class MesaJuego extends javax.swing.JFrame {
         botonServir = new javax.swing.JButton();
         botoPausa = new javax.swing.JButton();
         botonMazamorra = new javax.swing.JButton();
-        botonArroz = new javax.swing.JButton();
         labelPedido = new javax.swing.JLabel();
+        botonArroz = new javax.swing.JButton();
         OllaVacia = new javax.swing.JLabel();
         Fondo = new javax.swing.JLabel();
 
@@ -75,6 +98,39 @@ public class MesaJuego extends javax.swing.JFrame {
         jPanel1.setBackground(new java.awt.Color(242, 178, 65));
         jPanel1.setSize(new java.awt.Dimension(1280, 720));
         jPanel1.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
+
+        bocadillo1.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/CuboBocadillo.png"))); // NOI18N
+        jPanel1.add(bocadillo1, new org.netbeans.lib.awtextra.AbsoluteConstraints(730, 300, 150, -1));
+
+        bocadillo2.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/CuboBocadillo.png"))); // NOI18N
+        jPanel1.add(bocadillo2, new org.netbeans.lib.awtextra.AbsoluteConstraints(870, 590, -1, -1));
+
+        bocadillo3.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/CuboBocadillo.png"))); // NOI18N
+        jPanel1.add(bocadillo3, new org.netbeans.lib.awtextra.AbsoluteConstraints(990, 300, -1, -1));
+
+        panela1.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/CuboPanela.png"))); // NOI18N
+        jPanel1.add(panela1, new org.netbeans.lib.awtextra.AbsoluteConstraints(700, 520, 200, -1));
+
+        panela2.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/CuboPanela.png"))); // NOI18N
+        jPanel1.add(panela2, new org.netbeans.lib.awtextra.AbsoluteConstraints(940, 420, -1, -1));
+
+        panela3.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/CuboPanela.png"))); // NOI18N
+        jPanel1.add(panela3, new org.netbeans.lib.awtextra.AbsoluteConstraints(840, 280, 180, -1));
+
+        queso1.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/CuboQueso.png"))); // NOI18N
+        jPanel1.add(queso1, new org.netbeans.lib.awtextra.AbsoluteConstraints(680, 400, -1, -1));
+
+        queso2.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/CuboQueso.png"))); // NOI18N
+        jPanel1.add(queso2, new org.netbeans.lib.awtextra.AbsoluteConstraints(820, 450, -1, -1));
+
+        queso3.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/CuboQueso.png"))); // NOI18N
+        jPanel1.add(queso3, new org.netbeans.lib.awtextra.AbsoluteConstraints(1000, 480, -1, -1));
+
+        condensada.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/ChorroCondensada.png"))); // NOI18N
+        jPanel1.add(condensada, new org.netbeans.lib.awtextra.AbsoluteConstraints(720, 230, -1, -1));
+
+        arequipe.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/ChorroArequipe.png"))); // NOI18N
+        jPanel1.add(arequipe, new org.netbeans.lib.awtextra.AbsoluteConstraints(690, 400, -1, -1));
 
         botonCondensada.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/BotellaCondensada.png"))); // NOI18N
         botonCondensada.setContentAreaFilled(false);
@@ -99,7 +155,7 @@ public class MesaJuego extends javax.swing.JFrame {
         botonLimpiar.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/BotonLimpiar.png"))); // NOI18N
         botonLimpiar.setContentAreaFilled(false);
         botonLimpiar.addActionListener(this::botonLimpiarActionPerformed);
-        jPanel1.add(botonLimpiar, new org.netbeans.lib.awtextra.AbsoluteConstraints(50, 440, -1, -1));
+        jPanel1.add(botonLimpiar, new org.netbeans.lib.awtextra.AbsoluteConstraints(50, 450, -1, -1));
 
         botonQueso.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/TazonQueso.png"))); // NOI18N
         botonQueso.setContentAreaFilled(false);
@@ -109,10 +165,11 @@ public class MesaJuego extends javax.swing.JFrame {
         botonServir.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/BotonServir.png"))); // NOI18N
         botonServir.setContentAreaFilled(false);
         botonServir.addActionListener(this::botonServirActionPerformed);
-        jPanel1.add(botonServir, new org.netbeans.lib.awtextra.AbsoluteConstraints(50, 300, -1, -1));
+        jPanel1.add(botonServir, new org.netbeans.lib.awtextra.AbsoluteConstraints(50, 320, -1, -1));
 
         botoPausa.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/BotonPausa.png"))); // NOI18N
         botoPausa.setContentAreaFilled(false);
+        botoPausa.addActionListener(this::botoPausaActionPerformed);
         jPanel1.add(botoPausa, new org.netbeans.lib.awtextra.AbsoluteConstraints(860, 90, 130, 110));
 
         botonMazamorra.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/BotonMazamorra.png"))); // NOI18N
@@ -120,17 +177,17 @@ public class MesaJuego extends javax.swing.JFrame {
         botonMazamorra.addActionListener(this::botonMazamorraActionPerformed);
         jPanel1.add(botonMazamorra, new org.netbeans.lib.awtextra.AbsoluteConstraints(310, 700, -1, -1));
 
-        botonArroz.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/BotonArroz.png"))); // NOI18N
-        botonArroz.setContentAreaFilled(false);
-        botonArroz.addActionListener(this::botonArrozActionPerformed);
-        jPanel1.add(botonArroz, new org.netbeans.lib.awtextra.AbsoluteConstraints(10, 580, -1, -1));
-
         labelPedido.setBackground(new java.awt.Color(255, 255, 255));
         labelPedido.setFont(new java.awt.Font("Khmer MN", 1, 36)); // NOI18N
         labelPedido.setText("Pedido:");
         labelPedido.setVerticalAlignment(javax.swing.SwingConstants.TOP);
         labelPedido.setOpaque(true);
-        jPanel1.add(labelPedido, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 10, 560, 300));
+        jPanel1.add(labelPedido, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 0, 560, 330));
+
+        botonArroz.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/BotonArroz.png"))); // NOI18N
+        botonArroz.setContentAreaFilled(false);
+        botonArroz.addActionListener(this::botonArrozActionPerformed);
+        jPanel1.add(botonArroz, new org.netbeans.lib.awtextra.AbsoluteConstraints(10, 580, -1, -1));
 
         OllaVacia.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/OllaVacia.png"))); // NOI18N
         jPanel1.add(OllaVacia, new org.netbeans.lib.awtextra.AbsoluteConstraints(580, 210, -1, 580));
@@ -161,38 +218,162 @@ public class MesaJuego extends javax.swing.JFrame {
 
     private void botonCondensadaActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_botonCondensadaActionPerformed
         // TODO add your handling code here:
-        juego.agregarTopping(new ToppingLiquido("Leche Condensada"));
-    }//GEN-LAST:event_botonCondensadaActionPerformed
+       boolean agregado = juego.agregarTopping(
+        new ToppingLiquido("Leche Condensada")
+    );
 
+    if (agregado) {
+
+        int cantidad = juego.getPostreEnPreparacion().cantidadTopping("Leche Condensada");
+        condensada.setVisible(cantidad==1);
+    } else {
+
+        JOptionPane.showMessageDialog(
+            this,
+            "Maximo 1 porcion condensada"
+        );
+    }//GEN-LAST:event_botonCondensadaActionPerformed
+    }
     private void botonBocadilloActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_botonBocadilloActionPerformed
         // TODO add your handling code here:
-        juego.agregarTopping(new ToppingSolido("Bocadillo"));
+    boolean agregado = juego.agregarTopping(
+        new ToppingSolido("Bocadillo")
+    );
+
+    if (agregado) {
+
+        int cantidad = juego.getPostreEnPreparacion().cantidadTopping("Bocadillo");
+        bocadillo1.setVisible(cantidad>=1);
+        switch (cantidad) {
+            case 1:
+                bocadillo1.setVisible(true);
+                break;
+
+            case 2:
+                bocadillo2.setVisible(true);
+                break;
+
+            case 3:
+                bocadillo3.setVisible(true);
+                break;
+        }
+
+    } else {
+
+        JOptionPane.showMessageDialog(
+            this,
+            "Maximo 3 porciones de bocadillo"
+        );
+    }
     }//GEN-LAST:event_botonBocadilloActionPerformed
 
     private void botonPanelaActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_botonPanelaActionPerformed
         // TODO add your handling code here:
-        juego.agregarTopping(new ToppingSolido("Panela"));
+        boolean agregado = juego.agregarTopping(new ToppingSolido("Panela"));
+        if(agregado){
+        int cantidad = juego.getPostreEnPreparacion().cantidadTopping("Panela");
+        panela1.setVisible(cantidad>=1);
+        panela2.setVisible(cantidad>=2);
+        panela3.setVisible(cantidad==3);
+        }else{
+            JOptionPane.showMessageDialog(this,"Maximo 3 porciones de panela");
+        }
+        
+        
+        
     }//GEN-LAST:event_botonPanelaActionPerformed
 
     private void botonArequipeActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_botonArequipeActionPerformed
         // TODO add your handling code here:
-        juego.agregarTopping(new ToppingLiquido("Arequipe"));
+          boolean agregado = juego.agregarTopping(
+        new ToppingLiquido("Arequipe")
+    );
+
+    if (agregado) {
+
+        int cantidad = juego.getPostreEnPreparacion().cantidadTopping("Arequipe");
+        arequipe.setVisible(cantidad==1);
+    } else {
+
+        JOptionPane.showMessageDialog(
+            this,
+            "Maximo 1 porcion arequipe"
+        );
+    }      
+        
     }//GEN-LAST:event_botonArequipeActionPerformed
 
     private void botonLimpiarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_botonLimpiarActionPerformed
         // TODO add your handling code here:
+            bocadillo1.setVisible(false);
+    bocadillo2.setVisible(false);
+    bocadillo3.setVisible(false);    
+    panela1.setVisible(false);
+    panela2.setVisible(false);
+    panela3.setVisible(false);
+    queso1.setVisible(false);
+    queso2.setVisible(false);
+    queso3.setVisible(false);
+    condensada.setVisible(false);
+    arequipe.setVisible(false);
             juego.limpiarPreparacion();
             OllaVacia.setIcon(new ImageIcon(getClass().getResource("/Imagenes/OllaVacia.png")));
     }//GEN-LAST:event_botonLimpiarActionPerformed
 
     private void botonQuesoActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_botonQuesoActionPerformed
         // TODO add your handling code here:
-        juego.agregarTopping(new ToppingSolido("Queso"));
+                boolean agregado = juego.agregarTopping(new ToppingSolido("Queso"));
+        if(agregado){
+        int cantidad = juego.getPostreEnPreparacion().cantidadTopping("Queso");
+        queso1.setVisible(cantidad>=1);
+        queso2.setVisible(cantidad>=2);
+        queso3.setVisible(cantidad==3);
+        }else{
+            JOptionPane.showMessageDialog(this,"Maximo 3 porciones de queso");
+        }
     }//GEN-LAST:event_botonQuesoActionPerformed
 
     private void botonServirActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_botonServirActionPerformed
         // TODO add your handl,ing code here:
-        juego.servirYEvaluar();
+    juego.servirYEvaluar();
+
+    JOptionPane.showMessageDialog(this,
+            "Puntaje pedido #" + juego.getClienteActual()
+            + ": " + juego.getUltimoPuntaje());
+
+    if (juego.isJuegoTerminado()) {
+
+        PantallaFinal ventana5 =
+                new PantallaFinal(juego.getPuntaje());
+
+        ventana5.setVisible(true);
+        this.dispose();
+
+    } else {
+
+        bocadillo1.setVisible(false);
+        bocadillo2.setVisible(false);
+        bocadillo3.setVisible(false);
+
+        panela1.setVisible(false);
+        panela2.setVisible(false);
+        panela3.setVisible(false);
+
+        queso1.setVisible(false);
+        queso2.setVisible(false);
+        queso3.setVisible(false);
+
+        condensada.setVisible(false);
+        arequipe.setVisible(false);
+
+        OllaVacia.setIcon(new ImageIcon(
+                getClass().getResource("/Imagenes/OllaVacia.png")
+        ));
+
+        actualizarPedido();
+    }
+
+        
     }//GEN-LAST:event_botonServirActionPerformed
 
     private void botonMazamorraActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_botonMazamorraActionPerformed
@@ -206,6 +387,12 @@ public class MesaJuego extends javax.swing.JFrame {
         juego.agregarBase(new Base("Arroz con Leche"));
 // TODO add your handling code here:
     }//GEN-LAST:event_botonArrozActionPerformed
+
+    private void botoPausaActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_botoPausaActionPerformed
+        // TODO add your handling code here:
+        PantallaPausa ventana4 = new PantallaPausa();
+        ventana4.setVisible(true);
+    }//GEN-LAST:event_botoPausaActionPerformed
 
     /**
      * @param args the command line arguments
@@ -235,6 +422,10 @@ public class MesaJuego extends javax.swing.JFrame {
     // Variables declaration - do not modify//GEN-BEGIN:variables
     private javax.swing.JLabel Fondo;
     private javax.swing.JLabel OllaVacia;
+    private javax.swing.JLabel arequipe;
+    private javax.swing.JLabel bocadillo1;
+    private javax.swing.JLabel bocadillo2;
+    private javax.swing.JLabel bocadillo3;
     private javax.swing.JButton botoPausa;
     private javax.swing.JButton botonArequipe;
     private javax.swing.JButton botonArroz;
@@ -245,7 +436,14 @@ public class MesaJuego extends javax.swing.JFrame {
     private javax.swing.JButton botonPanela;
     private javax.swing.JButton botonQueso;
     private javax.swing.JButton botonServir;
+    private javax.swing.JLabel condensada;
     private javax.swing.JPanel jPanel1;
     private javax.swing.JLabel labelPedido;
+    private javax.swing.JLabel panela1;
+    private javax.swing.JLabel panela2;
+    private javax.swing.JLabel panela3;
+    private javax.swing.JLabel queso1;
+    private javax.swing.JLabel queso2;
+    private javax.swing.JLabel queso3;
     // End of variables declaration//GEN-END:variables
 }

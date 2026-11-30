@@ -47,16 +47,19 @@ public class PantallaDificultad extends javax.swing.JFrame {
         botonDificil.setFont(new java.awt.Font("Khmer MN", 1, 48)); // NOI18N
         botonDificil.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/BotonDificultad.png"))); // NOI18N
         botonDificil.setContentAreaFilled(false);
+        botonDificil.addActionListener(this::botonDificilActionPerformed);
         jPanel1.add(botonDificil, new org.netbeans.lib.awtextra.AbsoluteConstraints(950, 470, 490, 150));
 
         botonFacil.setFont(new java.awt.Font("Khmer MN", 1, 48)); // NOI18N
         botonFacil.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/BotonFacil.png"))); // NOI18N
         botonFacil.setContentAreaFilled(false);
+        botonFacil.addActionListener(this::botonFacilActionPerformed);
         jPanel1.add(botonFacil, new org.netbeans.lib.awtextra.AbsoluteConstraints(10, 470, 480, 140));
 
         botonMedio.setFont(new java.awt.Font("Khmer MN", 1, 48)); // NOI18N
         botonMedio.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/BotonMedio.png"))); // NOI18N
         botonMedio.setContentAreaFilled(false);
+        botonMedio.addActionListener(this::botonMedioActionPerformed);
         jPanel1.add(botonMedio, new org.netbeans.lib.awtextra.AbsoluteConstraints(490, 370, 490, 150));
 
         Fondo.setBackground(new java.awt.Color(153, 255, 153));
@@ -83,21 +86,27 @@ public class PantallaDificultad extends javax.swing.JFrame {
         pack();
     }// </editor-fold>//GEN-END:initComponents
 
-    private void botonFacil(java.awt.event.ActionEvent evt){
+    private void botonFacilActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_botonFacilActionPerformed
+        // TODO add your handling code here:
         MesaJuego ventana3 = new MesaJuego(1);
         ventana3.setVisible(true);
         this.dispose();
-    }
-    private void botonMedio(java.awt.event.ActionEvent evt){
+    }//GEN-LAST:event_botonFacilActionPerformed
+
+    private void botonMedioActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_botonMedioActionPerformed
+        // TODO add your handling code here:
         MesaJuego ventana3 = new MesaJuego(2);
         ventana3.setVisible(true);
         this.dispose();
-    }
-    private void botonDificil(java.awt.event.ActionEvent evt){
+    }//GEN-LAST:event_botonMedioActionPerformed
+
+    private void botonDificilActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_botonDificilActionPerformed
+        // TODO add your handling code here:
         MesaJuego ventana3 = new MesaJuego(3);
         ventana3.setVisible(true);
         this.dispose();
-    }
+    }//GEN-LAST:event_botonDificilActionPerformed
+
     /**
      * @param args the command line arguments
      */

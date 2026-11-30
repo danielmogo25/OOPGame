@@ -15,8 +15,10 @@ public class PantallaFinal extends javax.swing.JFrame {
     /**
      * Creates new form PantallaInicio
      */
-    public PantallaFinal() {
+    public PantallaFinal(int puntaje) {
         initComponents();
+        labelPuntaje.setText("FELICIDADES TU PUNTAJE FUE "+puntaje);
+              
     }
 
     /**
@@ -30,6 +32,7 @@ public class PantallaFinal extends javax.swing.JFrame {
 
         jPanel1 = new javax.swing.JPanel();
         jLabel1 = new javax.swing.JLabel();
+        labelPuntaje = new javax.swing.JLabel();
         Fondo = new javax.swing.JLabel();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
@@ -40,6 +43,12 @@ public class PantallaFinal extends javax.swing.JFrame {
 
         jLabel1.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/BotonPuntaje.png"))); // NOI18N
         jPanel1.add(jLabel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(430, 90, -1, -1));
+
+        labelPuntaje.setBackground(new java.awt.Color(0, 118, 215));
+        labelPuntaje.setFont(new java.awt.Font("Lao MN", 3, 36)); // NOI18N
+        labelPuntaje.setForeground(new java.awt.Color(255, 255, 255));
+        labelPuntaje.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
+        jPanel1.add(labelPuntaje, new org.netbeans.lib.awtextra.AbsoluteConstraints(260, 340, 1110, 270));
 
         Fondo.setBackground(new java.awt.Color(153, 255, 153));
         Fondo.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/Noche.png"))); // NOI18N
@@ -87,12 +96,13 @@ public class PantallaFinal extends javax.swing.JFrame {
         //</editor-fold>
 
         /* Create and display the form */
-        java.awt.EventQueue.invokeLater(() -> new PantallaFinal().setVisible(true));
+        java.awt.EventQueue.invokeLater(() -> new PantallaFinal(0).setVisible(true));
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
     private javax.swing.JLabel Fondo;
     private javax.swing.JLabel jLabel1;
     private javax.swing.JPanel jPanel1;
+    private javax.swing.JLabel labelPuntaje;
     // End of variables declaration//GEN-END:variables
 }
