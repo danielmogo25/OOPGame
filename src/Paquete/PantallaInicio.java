@@ -79,6 +79,15 @@ public class PantallaInicio extends javax.swing.JFrame {
         pack();
     }// </editor-fold>//GEN-END:initComponents
 
+    private void botonJugar(java.awt.event.ActionEvent evt){
+        PantallaDificultad ventana2 = new PantallaDificultad();
+        ventana2.setVisible(true);
+        this.dispose();
+    }
+    private void botonSalir(java.awt.event.ActionEvent evt){
+        this.dispose();
+    }
+    
     /**
      * @param args the command line arguments
      */

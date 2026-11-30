@@ -4,21 +4,48 @@
  */
 package Paquete;
 
+import Modelo.Juego;
+import Modelo.Base;
+import Modelo.Topping;
+import Modelo.ToppingSolido;
+import Modelo.ToppingLiquido;
+import javax.swing.ImageIcon;
 /**
  *
  * @author danielmogollon
  */
 public class MesaJuego extends javax.swing.JFrame {
-    
+    private Juego juego;
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(MesaJuego.class.getName());
 
     /**
      * Creates new form PantallaInicio
      */
     public MesaJuego() {
-        initComponents();
+        this(1);
     }
+    
+    public MesaJuego(int dificultad) {
+    initComponents();
+    juego = new Juego(dificultad);
+    actualizarPedido();
+    }   
+    
+    private void actualizarPedido() {
+    if (juego.hayMasClientes()) {
+        String pedido = juego.clienteEnTurno()
+                .getPostre().descripcion();
 
+        labelPedido.setText(
+            "<html>Pedido " +
+            (juego.getClienteActual() + 1) +
+            "/" + juego.getNumClientes() +
+            "<br>" +
+            pedido.replace("\n", "<br>") +
+            "</html>"
+        );
+    }
+}
     /**
      * This method is called from within the constructor to initialize the form.
      * WARNING: Do NOT modify this code. The content of this method is always
@@ -134,38 +161,50 @@ public class MesaJuego extends javax.swing.JFrame {
 
     private void botonCondensadaActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_botonCondensadaActionPerformed
         // TODO add your handling code here:
+        juego.agregarTopping(new ToppingLiquido("Leche Condensada"));
     }//GEN-LAST:event_botonCondensadaActionPerformed
 
     private void botonBocadilloActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_botonBocadilloActionPerformed
         // TODO add your handling code here:
+        juego.agregarTopping(new ToppingSolido("Bocadillo"));
     }//GEN-LAST:event_botonBocadilloActionPerformed
 
     private void botonPanelaActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_botonPanelaActionPerformed
         // TODO add your handling code here:
+        juego.agregarTopping(new ToppingSolido("Panela"));
     }//GEN-LAST:event_botonPanelaActionPerformed
 
     private void botonArequipeActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_botonArequipeActionPerformed
         // TODO add your handling code here:
+        juego.agregarTopping(new ToppingLiquido("Arequipe"));
     }//GEN-LAST:event_botonArequipeActionPerformed
 
     private void botonLimpiarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_botonLimpiarActionPerformed
         // TODO add your handling code here:
+            juego.limpiarPreparacion();
+            OllaVacia.setIcon(new ImageIcon(getClass().getResource("/Imagenes/OllaVacia.png")));
     }//GEN-LAST:event_botonLimpiarActionPerformed
 
     private void botonQuesoActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_botonQuesoActionPerformed
         // TODO add your handling code here:
+        juego.agregarTopping(new ToppingSolido("Queso"));
     }//GEN-LAST:event_botonQuesoActionPerformed
 
     private void botonServirActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_botonServirActionPerformed
-        // TODO add your handling code here:
+        // TODO add your handl,ing code here:
+        juego.servirYEvaluar();
     }//GEN-LAST:event_botonServirActionPerformed
 
     private void botonMazamorraActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_botonMazamorraActionPerformed
         // TODO add your handling code here:
+        OllaVacia.setIcon( new ImageIcon(getClass().getResource("/Imagenes/OllaMazamorra.png")));
+        juego.agregarBase(new Base("Mazamorra"));
     }//GEN-LAST:event_botonMazamorraActionPerformed
 
     private void botonArrozActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_botonArrozActionPerformed
-        // TODO add your handling code here:
+        OllaVacia.setIcon( new ImageIcon(getClass().getResource("/Imagenes/OllaArroz.png")));
+        juego.agregarBase(new Base("Arroz con Leche"));
+// TODO add your handling code here:
     }//GEN-LAST:event_botonArrozActionPerformed
 
     /**

@@ -83,6 +83,21 @@ public class PantallaDificultad extends javax.swing.JFrame {
         pack();
     }// </editor-fold>//GEN-END:initComponents
 
+    private void botonFacil(java.awt.event.ActionEvent evt){
+        MesaJuego ventana3 = new MesaJuego(1);
+        ventana3.setVisible(true);
+        this.dispose();
+    }
+    private void botonMedio(java.awt.event.ActionEvent evt){
+        MesaJuego ventana3 = new MesaJuego(2);
+        ventana3.setVisible(true);
+        this.dispose();
+    }
+    private void botonDificil(java.awt.event.ActionEvent evt){
+        MesaJuego ventana3 = new MesaJuego(3);
+        ventana3.setVisible(true);
+        this.dispose();
+    }
     /**
      * @param args the command line arguments
      */
