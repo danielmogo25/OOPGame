@@ -9,7 +9,7 @@ package Paquete;
  * @author danielmogollon
  */
 public class PantallaFinal extends javax.swing.JFrame {
-    
+    //dfh
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(PantallaFinal.class.getName());
 
     /**
