@@ -42,7 +42,7 @@ public class PantallaDificultad extends javax.swing.JFrame {
         jPanel1.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
         jLabel1.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/BotonSeleccion.png"))); // NOI18N
-        jPanel1.add(jLabel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(380, 120, -1, -1));
+        jPanel1.add(jLabel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(420, 120, -1, -1));
 
         botonDificil.setFont(new java.awt.Font("Khmer MN", 1, 48)); // NOI18N
         botonDificil.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/BotonDificultad.png"))); // NOI18N
@@ -57,7 +57,7 @@ public class PantallaDificultad extends javax.swing.JFrame {
         botonMedio.setFont(new java.awt.Font("Khmer MN", 1, 48)); // NOI18N
         botonMedio.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/BotonMedio.png"))); // NOI18N
         botonMedio.setContentAreaFilled(false);
-        jPanel1.add(botonMedio, new org.netbeans.lib.awtextra.AbsoluteConstraints(470, 370, 490, 150));
+        jPanel1.add(botonMedio, new org.netbeans.lib.awtextra.AbsoluteConstraints(490, 370, 490, 150));
 
         Fondo.setBackground(new java.awt.Color(153, 255, 153));
         Fondo.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/PuestoInicio.png"))); // NOI18N

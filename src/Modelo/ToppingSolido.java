@@ -8,6 +8,15 @@ package Modelo;
  *
  * @author danielmogollon
  */
-public class ToppingSolido {
-    
+public class ToppingSolido extends Topping {
+
+    // Llama al constructor de Topping con maximo 3 porciones
+    public ToppingSolido(String nombre) {
+        super(nombre, 3);
+    }
+
+    @Override
+    public void servir() {
+        // Aqui no hace falta hacer nada
+    }
 }

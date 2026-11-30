@@ -37,6 +37,8 @@ public class MesaJuego extends javax.swing.JFrame {
         botonQueso = new javax.swing.JButton();
         botonServir = new javax.swing.JButton();
         botoPausa = new javax.swing.JButton();
+        botonMazamorra = new javax.swing.JButton();
+        botonArroz = new javax.swing.JButton();
         labelPedido = new javax.swing.JLabel();
         OllaVacia = new javax.swing.JLabel();
         Fondo = new javax.swing.JLabel();
@@ -50,7 +52,7 @@ public class MesaJuego extends javax.swing.JFrame {
         botonCondensada.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/BotellaCondensada.png"))); // NOI18N
         botonCondensada.setContentAreaFilled(false);
         botonCondensada.addActionListener(this::botonCondensadaActionPerformed);
-        jPanel1.add(botonCondensada, new org.netbeans.lib.awtextra.AbsoluteConstraints(960, 0, 220, 270));
+        jPanel1.add(botonCondensada, new org.netbeans.lib.awtextra.AbsoluteConstraints(1010, 0, 220, 270));
 
         botonBocadillo.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/TazonBocadillos.png"))); // NOI18N
         botonBocadillo.setContentAreaFilled(false);
@@ -65,12 +67,12 @@ public class MesaJuego extends javax.swing.JFrame {
         botonArequipe.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/BotellaArequipe.png"))); // NOI18N
         botonArequipe.setContentAreaFilled(false);
         botonArequipe.addActionListener(this::botonArequipeActionPerformed);
-        jPanel1.add(botonArequipe, new org.netbeans.lib.awtextra.AbsoluteConstraints(510, 10, 200, 260));
+        jPanel1.add(botonArequipe, new org.netbeans.lib.awtextra.AbsoluteConstraints(620, 10, 200, 260));
 
         botonLimpiar.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/BotonLimpiar.png"))); // NOI18N
         botonLimpiar.setContentAreaFilled(false);
         botonLimpiar.addActionListener(this::botonLimpiarActionPerformed);
-        jPanel1.add(botonLimpiar, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 610, -1, -1));
+        jPanel1.add(botonLimpiar, new org.netbeans.lib.awtextra.AbsoluteConstraints(50, 440, -1, -1));
 
         botonQueso.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/TazonQueso.png"))); // NOI18N
         botonQueso.setContentAreaFilled(false);
@@ -80,21 +82,31 @@ public class MesaJuego extends javax.swing.JFrame {
         botonServir.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/BotonServir.png"))); // NOI18N
         botonServir.setContentAreaFilled(false);
         botonServir.addActionListener(this::botonServirActionPerformed);
-        jPanel1.add(botonServir, new org.netbeans.lib.awtextra.AbsoluteConstraints(30, 460, -1, -1));
+        jPanel1.add(botonServir, new org.netbeans.lib.awtextra.AbsoluteConstraints(50, 300, -1, -1));
 
         botoPausa.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/BotonPausa.png"))); // NOI18N
         botoPausa.setContentAreaFilled(false);
-        jPanel1.add(botoPausa, new org.netbeans.lib.awtextra.AbsoluteConstraints(790, 50, 130, 110));
+        jPanel1.add(botoPausa, new org.netbeans.lib.awtextra.AbsoluteConstraints(860, 90, 130, 110));
+
+        botonMazamorra.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/BotonMazamorra.png"))); // NOI18N
+        botonMazamorra.setContentAreaFilled(false);
+        botonMazamorra.addActionListener(this::botonMazamorraActionPerformed);
+        jPanel1.add(botonMazamorra, new org.netbeans.lib.awtextra.AbsoluteConstraints(310, 700, -1, -1));
+
+        botonArroz.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/BotonArroz.png"))); // NOI18N
+        botonArroz.setContentAreaFilled(false);
+        botonArroz.addActionListener(this::botonArrozActionPerformed);
+        jPanel1.add(botonArroz, new org.netbeans.lib.awtextra.AbsoluteConstraints(10, 580, -1, -1));
 
         labelPedido.setBackground(new java.awt.Color(255, 255, 255));
         labelPedido.setFont(new java.awt.Font("Khmer MN", 1, 36)); // NOI18N
         labelPedido.setText("Pedido:");
         labelPedido.setVerticalAlignment(javax.swing.SwingConstants.TOP);
         labelPedido.setOpaque(true);
-        jPanel1.add(labelPedido, new org.netbeans.lib.awtextra.AbsoluteConstraints(60, 40, 430, 400));
+        jPanel1.add(labelPedido, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 10, 560, 300));
 
         OllaVacia.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/OllaVacia.png"))); // NOI18N
-        jPanel1.add(OllaVacia, new org.netbeans.lib.awtextra.AbsoluteConstraints(510, 210, -1, 580));
+        jPanel1.add(OllaVacia, new org.netbeans.lib.awtextra.AbsoluteConstraints(580, 210, -1, 580));
 
         Fondo.setBackground(new java.awt.Color(153, 255, 153));
         Fondo.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Imagenes/MesaMadera.png"))); // NOI18N
@@ -148,6 +160,14 @@ public class MesaJuego extends javax.swing.JFrame {
         // TODO add your handling code here:
     }//GEN-LAST:event_botonServirActionPerformed
 
+    private void botonMazamorraActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_botonMazamorraActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_botonMazamorraActionPerformed
+
+    private void botonArrozActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_botonArrozActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_botonArrozActionPerformed
+
     /**
      * @param args the command line arguments
      */
@@ -178,9 +198,11 @@ public class MesaJuego extends javax.swing.JFrame {
     private javax.swing.JLabel OllaVacia;
     private javax.swing.JButton botoPausa;
     private javax.swing.JButton botonArequipe;
+    private javax.swing.JButton botonArroz;
     private javax.swing.JButton botonBocadillo;
     private javax.swing.JButton botonCondensada;
     private javax.swing.JButton botonLimpiar;
+    private javax.swing.JButton botonMazamorra;
     private javax.swing.JButton botonPanela;
     private javax.swing.JButton botonQueso;
     private javax.swing.JButton botonServir;
